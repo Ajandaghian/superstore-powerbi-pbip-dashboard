@@ -2,11 +2,14 @@
 
 > A Power BI dashboard project built with `.pbip` structure for version control and collaboration.
 
-Video embed:
+Video Demo:
 
-<video src="assets/superstore_dashboard_demo.mp4" controls width="900">
-Watch demo video in asset folder: [demo](./assets/superstore_dashboard_demo.mp4)
-</video>
+[![Watch Demo](https://img.youtube.com/vi/PjAXkZimNTo/1.jpg)](https://www.youtube.com/watch?v=PjAXkZimNTo)
+
+[Watch demo video](https://youtu.be/PjAXkZimNTo) (59 seconds)
+
+
+
 ---
 
 ## 1. Project Overview
