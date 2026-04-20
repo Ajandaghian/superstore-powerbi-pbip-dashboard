@@ -1,0 +1,73 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 927,
+            "y": 0
+          },
+          "nodeIndex": "_measures",
+          "nodeLineageTag": "00c47ec4-2993-45e6-b3cf-f87dc5d93319",
+          "size": {
+            "height": 753.38272179771616,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 360,
+            "y": 63
+          },
+          "nodeIndex": "DateTable",
+          "nodeLineageTag": "1d98595a-2510-4c79-a498-3cd68b96e728",
+          "size": {
+            "height": 859.235591100427,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 25.337715574252798,
+            "y": 685.8663774083517
+          },
+          "nodeIndex": "Dim_Country",
+          "nodeLineageTag": "caa5305b-1a5a-45d9-8a68-a460c3b8b5c3",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 32,
+            "y": 272
+          },
+          "nodeIndex": "Fact_Sales",
+          "size": {
+            "height": 301.5,
+            "width": 234
+          },
+          "zIndex": 2
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 74.631892853165056,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

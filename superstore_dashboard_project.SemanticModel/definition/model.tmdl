@@ -1,0 +1,22 @@
+model Model
+	culture: en-GB
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["DirectQuery to AS - SM_superstore"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table _measures
+ref table Fact_Sales
+ref table DateTable
+ref table LocalDateTable_63ede8f2-687c-4f56-ba1b-5283d456d7f9
+ref table Dim_Country
+
+ref cultureInfo en-GB
+

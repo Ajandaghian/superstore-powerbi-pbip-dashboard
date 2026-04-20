@@ -1,0 +1,13 @@
+relationship 2fe01a30-cf8f-4c63-a348-1cab34cfc01d
+	fromColumn: Fact_Sales.date_key
+	toColumn: DateTable.'Date Key'
+
+relationship 045ded97-ed4b-456b-b608-e2b822a63aa6
+	fromColumn: DateTable.Date
+	toColumn: LocalDateTable_63ede8f2-687c-4f56-ba1b-5283d456d7f9.Date
+
+relationship 3651f80b-e8fe-e2ff-5be1-a3cdb150d5ad
+	securityFilteringBehavior: none
+	fromColumn: Fact_Sales.country_region
+	toColumn: Dim_Country.Country
+

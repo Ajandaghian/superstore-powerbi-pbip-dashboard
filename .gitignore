@@ -1,0 +1,16 @@
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Power BI Project local workspace and cache settings
+.pbi/
+
+# Ignore Power BI binary files (prevents pushing heavy data files)
+*.pbix
+*.pbit
+
+# Ignore backup and temporary files
+*.bak
+*~
+
+# Ignore VS Code settings (if you use it to edit JSON files)
+.vscode/

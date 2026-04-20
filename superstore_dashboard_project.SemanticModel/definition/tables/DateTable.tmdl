@@ -1,0 +1,230 @@
+table DateTable
+	lineageTag: 1d98595a-2510-4c79-a498-3cd68b96e728
+	sourceLineageTag: 2a16bd30-afc6-4c15-8f90-311bd64f9ca1
+
+	column Date
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 8e9285dd-4eca-49f9-b1d5-858879416f40
+		sourceLineageTag: f9219586-b206-495b-b2a0-592545ff2a2c
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Date
+
+		variation Variation
+			isDefault
+			relationship: 045ded97-ed4b-456b-b608-e2b822a63aa6
+			defaultHierarchy: LocalDateTable_63ede8f2-687c-4f56-ba1b-5283d456d7f9.'Gerarchia data'
+
+		changedProperty = FormatString
+
+		annotation SummarizationSetBy = User
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 69805384-0870-43f6-82f2-67aaadf43f14
+		sourceLineageTag: 7a0344df-e941-4fc4-b338-c30c8bbffdd2
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = User
+
+	column 'Month Number'
+		dataType: int64
+		formatString: 0
+		lineageTag: 71ca5524-cb36-4c15-866a-4a8c742c0eb7
+		sourceLineageTag: cbd44cb5-aefc-446e-93cd-26a75f04572f
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Month Number
+
+		annotation SummarizationSetBy = User
+
+	column 'Month Name'
+		dataType: string
+		lineageTag: 26e80b58-caca-4ecc-95e9-de444dcb67eb
+		sourceLineageTag: eb1fbcae-3bcf-4c76-bb57-8febdb4a766a
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Month Name
+
+		annotation SummarizationSetBy = User
+
+	column 'Month Short'
+		dataType: string
+		lineageTag: 266f5762-262f-4ff9-adcc-00a467cd2816
+		sourceLineageTag: ceb98d12-f4da-453d-b328-a901bb04b9a5
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Month Short
+
+		annotation SummarizationSetBy = User
+
+	column Year-Month
+		dataType: string
+		lineageTag: a22bd204-7d03-469d-b715-faa829bb1505
+		sourceLineageTag: 91fe778a-1906-478f-a4c5-d24c39ca58e4
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Year-Month
+
+		annotation SummarizationSetBy = User
+
+	column Quarter
+		dataType: string
+		lineageTag: d803e767-bb83-4cc0-b43c-ac0e1e56c3c8
+		sourceLineageTag: 50350e40-866b-4110-b6d5-f3199b16e6b1
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Quarter
+
+		annotation SummarizationSetBy = User
+
+	column Year-Quarter
+		dataType: string
+		lineageTag: e18eec1f-f48a-41a9-8204-c261565d6a9a
+		sourceLineageTag: 0fb961df-abba-4633-83ee-4077ff5e4acd
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Year-Quarter
+
+		annotation SummarizationSetBy = User
+
+	column Day
+		dataType: int64
+		formatString: 0
+		lineageTag: 256438f1-f9ef-4063-a2a4-be6cc7ced55c
+		sourceLineageTag: a0df62da-5f1c-4190-b6aa-346c4b2ee9cb
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Day
+
+		annotation SummarizationSetBy = User
+
+	column 'Day Name'
+		dataType: string
+		lineageTag: 1b713619-7de5-498b-8d19-71137fabdeb8
+		sourceLineageTag: 6080f0b8-d489-4f8b-bea1-d4de0d79cbf3
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Day Name
+
+		annotation SummarizationSetBy = User
+
+	column 'Day Short'
+		dataType: string
+		lineageTag: a7c98576-6a8e-4893-84dd-af5372a21ab2
+		sourceLineageTag: 577b68e7-c373-4e48-9fd4-a19d57f684a1
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Day Short
+
+		annotation SummarizationSetBy = User
+
+	column 'Day of Week'
+		dataType: int64
+		formatString: 0
+		lineageTag: 5d091809-1376-45d1-82c4-f53af421da6e
+		sourceLineageTag: bbfa53e3-921b-4f82-b74d-6d47e46d77ec
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Day of Week
+
+		annotation SummarizationSetBy = User
+
+	column 'Week Number'
+		dataType: int64
+		formatString: 0
+		lineageTag: 559c96a0-6ae5-407f-a89a-735c90eba7bd
+		sourceLineageTag: d71ab583-8c8b-4f0f-b7c9-654a19072446
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: Week Number
+
+		annotation SummarizationSetBy = User
+
+	column Year-Week
+		dataType: string
+		lineageTag: cc27c4e8-948b-454d-910c-fea49ab5db10
+		sourceLineageTag: 5a84067a-a468-46c1-94f2-568064a5b7bb
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Year-Week
+
+		annotation SummarizationSetBy = User
+
+	column 'Is Weekend'
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: bf4201a0-7e1e-4b04-b268-6105a0228471
+		sourceLineageTag: 121fbb96-dea1-4154-a6c2-71fb8775170b
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Is Weekend
+
+		annotation SummarizationSetBy = User
+
+	column 'Is Today'
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 4017dedc-1bf4-4023-a566-73f8e7130660
+		sourceLineageTag: 6cf9aec7-794d-404d-ad10-66916988b4a5
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Is Today
+
+		annotation SummarizationSetBy = User
+
+	column 'Is Current Month'
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: e21f0149-a18e-46c0-8f36-5bb8405eba63
+		sourceLineageTag: 5ad86f27-9227-481d-9b07-7513ddcb34a7
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Is Current Month
+
+		annotation SummarizationSetBy = User
+
+	column 'Is Current Year'
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 45967992-ef9f-4071-8cdf-0c046aad0514
+		sourceLineageTag: 60a8f765-d9af-4e94-98b2-89ce071367cb
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Is Current Year
+
+		annotation SummarizationSetBy = User
+
+	column 'Date Key'
+		dataType: int64
+		isNullable: false
+		formatString: 0
+		lineageTag: 79b7f936-4f3b-487a-b24a-bfc025bc3900
+		sourceLineageTag: 704dd04a-4874-4434-a1a4-41e3764f1e1c
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Date Key
+
+		annotation SummarizationSetBy = User
+
+	column 'date copy' = 'DateTable'[Date].[Date]
+		formatString: Short Date
+		lineageTag: d951a4b4-ae0d-4265-8b1c-963622be7c34
+		summarizeBy: none
+
+		changedProperty = Name
+
+		changedProperty = FormatString
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DateTable = entity
+		mode: directQuery
+		source
+			entityName: DateTable
+			expressionSource: 'DirectQuery to AS - SM_superstore'
+

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "83eaf33b27be066b1b22",
+  "displayName": "Regional",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "pageBinding": {
+    "name": "7cca2722c257de0b6017",
+    "type": "Default",
+    "parameters": []
+  }
+}

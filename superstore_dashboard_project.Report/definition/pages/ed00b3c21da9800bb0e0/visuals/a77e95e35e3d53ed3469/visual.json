@@ -1,0 +1,117 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "a77e95e35e3d53ed3469",
+  "position": {
+    "x": 412,
+    "y": 372,
+    "z": 2000,
+    "height": 184,
+    "width": 456,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "This page is under construction. I'm currently building analytics for:",
+                    "textStyle": {
+                      "fontFamily": "Anthropic Sans, sans-serif",
+                      "fontSize": "11pt",
+                      "color": "#666666"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "- Category performance deep dive",
+                    "textStyle": {
+                      "fontFamily": "Anthropic Sans, sans-serif",
+                      "fontSize": "11pt",
+                      "color": "#666666"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "- Product profitability analysis",
+                    "textStyle": {
+                      "fontFamily": "Anthropic Sans, sans-serif",
+                      "fontSize": "11pt",
+                      "color": "#666666"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "- Customer segmentation insights",
+                    "textStyle": {
+                      "fontFamily": "Anthropic Sans, sans-serif",
+                      "fontSize": "11pt",
+                      "color": "#666666"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Any idea? Contact me at: "
+                  },
+                  {
+                    "value": "https://www.linkedin.com/in/amirh-jandaghian/",
+                    "textStyle": {},
+                    "url": "https://www.linkedin.com/in/amirh-jandaghian/"
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Coming Soon! ....",
+                    "textStyle": {
+                      "fontSize": "11pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

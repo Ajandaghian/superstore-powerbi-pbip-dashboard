@@ -1,0 +1,120 @@
+table LocalDateTable_63ede8f2-687c-4f56-ba1b-5283d456d7f9
+	showAsVariationsOnly
+	lineageTag: 2ea30644-8937-4e3d-80d7-e816f822db48
+	sourceLineageTag: 3e8bbc8a-1fab-4929-945f-7715585b8d76
+
+	column Date
+		dataType: dateTime
+		isHidden
+		isNullable: false
+		formatString: General Number
+		lineageTag: ed2d3f05-312d-4d9a-9025-268939062694
+		sourceLineageTag: a0c89a6d-0ef5-41e5-8a32-410b4f2e6e5d
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = User
+
+	column Anno
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d8086012-fbb2-41c1-80fd-86ad9290856f
+		sourceLineageTag: 624780a7-76c9-4ed5-b1f2-255c854bdb80
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Anno
+
+		annotation SummarizationSetBy = User
+
+	column NumMese
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a38df1ee-d197-48d0-9a19-e4feb580276d
+		sourceLineageTag: 99e8e372-c724-4c46-b3f4-69557d6d0379
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: NumMese
+
+		annotation SummarizationSetBy = User
+
+	column Mese
+		dataType: string
+		isHidden
+		lineageTag: 54db8f6c-1393-4be5-b0de-9b3af7a53540
+		sourceLineageTag: 378fee5b-058c-4796-bf8c-e8713781d10a
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Mese
+		sortByColumn: NumMese
+
+		annotation SummarizationSetBy = User
+
+	column NumTrimestre
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ec057b2e-ec80-406b-a556-1e56552023dd
+		sourceLineageTag: f6533cd5-cb1f-4da2-90cd-c8755c3e5a7d
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: NumTrimestre
+
+		annotation SummarizationSetBy = User
+
+	column Trimestre
+		dataType: string
+		isHidden
+		lineageTag: ba5ac8aa-3d10-427d-94b5-dcbdf671a6a6
+		sourceLineageTag: 343b3b32-4a23-479e-ba39-77c8f063f5eb
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Trimestre
+		sortByColumn: NumTrimestre
+
+		annotation SummarizationSetBy = User
+
+	column Giorno
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d90289d3-9ad9-4e9d-b840-3b9ea070bfef
+		sourceLineageTag: c096b66a-1c03-4e99-b2c5-0d76c842d16a
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: Giorno
+
+		annotation SummarizationSetBy = User
+
+	hierarchy 'Gerarchia data'
+		lineageTag: b636562e-78dd-449d-ab36-fccdbee74834
+		sourceLineageTag: 028bbc87-bf5b-4f08-a3c6-d5d7d86129aa
+
+		level Anno
+			lineageTag: 9effa9a8-262d-4ddd-9647-e614a96c3f2b
+			sourceLineageTag: 0fb23371-d989-431c-b465-c141bf8b98bb
+			column: Anno
+
+		level Trimestre
+			lineageTag: 9636b0ee-2051-4a73-888c-60de47946c79
+			sourceLineageTag: fd2ff510-4328-485a-812d-460835c9a0c3
+			column: Trimestre
+
+		level Mese
+			lineageTag: 7a09f0ad-615e-409b-81ce-e919d3374f80
+			sourceLineageTag: 1125d6cb-2b76-45ef-9f93-5da9ce199f9a
+			column: Mese
+
+		level Giorno
+			lineageTag: 77fc00d9-c78c-4e20-8eea-e7d4f8a9bfa3
+			sourceLineageTag: 2d542d78-c027-4748-bd28-e2abe03af492
+			column: Giorno
+
+	partition LocalDateTable_63ede8f2-687c-4f56-ba1b-5283d456d7f9 = entity
+		mode: directQuery
+		source
+			entityName: LocalDateTable_63ede8f2-687c-4f56-ba1b-5283d456d7f9
+			expressionSource: 'DirectQuery to AS - SM_superstore'
+

@@ -1,0 +1,11 @@
+expression 'DirectQuery to AS - SM_superstore' =
+		let
+		    Source = AnalysisServices.Database("powerbi://api.powerbi.com/v1.0/72486617-170a-4510-af8c-8925167a7e55/Jandaghian_WS", "SM_superstore"),
+		    Cubes = Table.Combine(Source[Data]),
+		    Cube = Cubes{[Id="Model", Kind="Cube"]}[Data]
+		in
+		    Cube
+	lineageTag: c2ef3ce0-9866-45c0-a815-a28c6255d957
+
+	annotation PBI_IncludeFutureArtifacts = True
+

@@ -1,0 +1,237 @@
+table Fact_Sales
+	lineageTag: 77c19887-0840-4340-b231-da440bf69523
+	sourceLineageTag: a80254ec-a105-4d03-bd5e-592885a5a524
+
+	column order_id
+		dataType: string
+		lineageTag: 54b9c184-1564-4532-af5d-655059bec5c4
+		sourceLineageTag: 478e9110-b03f-4bf0-9d48-5bc5563d8d5a
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = User
+
+	column ship_mode
+		dataType: string
+		lineageTag: 63f70541-6b93-45d2-970a-6a6b1956232a
+		sourceLineageTag: 46353fb4-1593-4107-88d4-53678fe44e7d
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: ship_mode
+
+		annotation SummarizationSetBy = User
+
+	column customer_id
+		dataType: string
+		lineageTag: 7c68f790-298f-4b63-aa11-1bacd57312ed
+		sourceLineageTag: a8835568-5f89-49c7-a9aa-ab75bbc6fa3e
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = User
+
+	column customer_name
+		dataType: string
+		lineageTag: 109546b2-47a6-4308-97c7-0ae0807f47ed
+		sourceLineageTag: 564382e6-f107-4456-96e4-a880d091a1ae
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: customer_name
+
+		annotation SummarizationSetBy = User
+
+	column segment
+		dataType: string
+		lineageTag: e0185383-e9ae-459e-b5a6-e27848018fa3
+		sourceLineageTag: a3282e7e-aced-4c6b-a38f-5ff4f20082b2
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: segment
+
+		annotation SummarizationSetBy = User
+
+	column city
+		dataType: string
+		lineageTag: 36d29b5f-893e-4607-ae09-7ad56860c025
+		sourceLineageTag: a5d7fd93-2b29-464b-81cc-aabbc66f54c8
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = User
+
+	column postal_code
+		dataType: string
+		lineageTag: 5d458133-1a66-472a-9695-4ef86a79f031
+		sourceLineageTag: 5653478f-cd1a-42f9-8042-b497d701a5e7
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: postal_code
+
+		annotation SummarizationSetBy = User
+
+	column region
+		dataType: string
+		lineageTag: bd696c18-39cd-4c04-9d0d-aa8c8185bc51
+		sourceLineageTag: a68025dd-c69d-4d35-b6bf-18058ff12b69
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = User
+
+	column product_id
+		dataType: string
+		lineageTag: 37b869b1-7ccf-4236-b2c2-7587b4b06274
+		sourceLineageTag: 3f054d07-76a5-4ce0-a469-8d274878e80a
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: product_id
+
+		annotation SummarizationSetBy = User
+
+	column category
+		dataType: string
+		lineageTag: b0eddaa5-ae42-4740-913c-5d37a0197c99
+		sourceLineageTag: f392ffa6-e133-4c69-b3f5-e4f34647ab2c
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = User
+
+	column product_name
+		dataType: string
+		lineageTag: 26ce0c2f-3ff0-4aeb-b4ab-002791134a49
+		sourceLineageTag: 02f5c481-d99a-4d80-b46a-b974916a6f02
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: product_name
+
+		annotation SummarizationSetBy = User
+
+	column row_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 749e2a91-feff-47bf-97bd-76528df2ad10
+		sourceLineageTag: edd1d07a-4424-46ba-9ab7-dcad0f8a89f0
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: row_id
+
+		annotation SummarizationSetBy = User
+
+	column order_date
+		dataType: dateTime
+		formatString: General Number
+		lineageTag: 258a1e4b-0b94-4e31-af16-ad6d124ae94b
+		sourceLineageTag: c60a4d9c-d986-44ba-a96c-abdfdd183369
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: order_date
+
+		annotation SummarizationSetBy = User
+
+	column ship_date
+		dataType: dateTime
+		formatString: General Number
+		lineageTag: 5ea61871-1b3c-4429-b7f6-27c24955b55c
+		sourceLineageTag: fe3d950f-feb7-4ec9-be32-d2ed0df2767d
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: ship_date
+
+		annotation SummarizationSetBy = User
+
+	column country_region
+		dataType: string
+		lineageTag: 42de2149-3b59-473c-a8de-5344b1852ac1
+		sourceLineageTag: 2d22e7a4-52f3-4c25-a3e5-867bf64a2be6
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: country_region
+
+		annotation SummarizationSetBy = User
+
+	column state_province
+		dataType: string
+		lineageTag: b193a685-24fa-48cb-98af-10fd062027e2
+		sourceLineageTag: d366aef7-fbe1-4218-bdba-2eaf3a8456a9
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: state_province
+
+		annotation SummarizationSetBy = User
+
+	column sub_category
+		dataType: string
+		lineageTag: e330e43c-5ca5-4ed5-b14b-bd14399061ee
+		sourceLineageTag: 83e22889-e310-4510-a929-1ec6f18c695e
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: sub_category
+
+		annotation SummarizationSetBy = User
+
+	column sales
+		dataType: double
+		lineageTag: a27862ed-c38a-4f74-8e95-23adc63659a9
+		sourceLineageTag: c5ed4efd-d4ef-4de5-8e65-52bbec1f7402
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: sales
+
+		annotation SummarizationSetBy = User
+
+	column quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: f720be6c-0c4d-49be-be5e-8b11fb7fbacd
+		sourceLineageTag: b0f85749-088a-4f1e-b0cd-93721a353613
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: quantity
+
+		annotation SummarizationSetBy = User
+
+	column discount
+		dataType: double
+		lineageTag: 5c3fdb83-a74e-4d6c-983e-7cc01047d5ba
+		sourceLineageTag: 808e9845-86c7-4397-a3e6-a87d3514148f
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: discount
+
+		annotation SummarizationSetBy = User
+
+	column profit
+		dataType: double
+		lineageTag: 37c6f1a8-921e-4e67-8309-977761a5b6e7
+		sourceLineageTag: b7bb50ac-87f2-4eae-9082-cd821e3cf93d
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: profit
+
+		annotation SummarizationSetBy = User
+
+	column date_key
+		dataType: int64
+		formatString: 0
+		lineageTag: fe5343a3-036e-48f9-901a-d62ac083d46a
+		sourceLineageTag: b4730a8d-578c-44d9-ac6b-8188b0ab57c0
+		dataCategory: Uncategorized
+		summarizeBy: none
+		sourceColumn: date_key
+
+		annotation SummarizationSetBy = User
+
+	partition Fact_Sales = entity
+		mode: directQuery
+		source
+			entityName: sales
+			expressionSource: 'DirectQuery to AS - SM_superstore'
+
+	changedProperty = Name
+

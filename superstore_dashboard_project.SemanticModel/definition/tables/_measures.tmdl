@@ -1,0 +1,189 @@
+table _measures
+	lineageTag: 00c47ec4-2993-45e6-b3cf-f87dc5d93319
+	sourceLineageTag: 337eb803-f12d-4a82-ad39-54e376fac3e3
+
+	measure 'Total Sales' = sum(Fact_Sales[sales])
+		lineageTag: 587d4d17-10cd-447b-8aa4-8883bbead2e2
+
+		changedProperty = Name
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Sales PQ' = ```
+			
+			CALCULATE(
+			    [Total Sales],
+			    REMOVEFILTERS(DateTable[Year-Quarter]),
+			    DATEADD(DateTable[date copy], -1, QUARTER)    
+			)
+			```
+		lineageTag: a6f838c9-7a97-47a4-93e1-423bb80a38c9
+
+		changedProperty = Name
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Sales QoQ abs' = [Total Sales] - [Sales PQ]
+		lineageTag: 86755ac8-59e3-4d9a-be91-6c7d120ebb70
+
+		changedProperty = Name
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Sales QoQ %' =
+			DIVIDE(
+			    [Total Sales] - [Sales PQ],
+			    [Sales PQ]
+			)
+		formatString: 0%;-0%;0%
+		lineageTag: cc9338e7-42c3-4245-bd1b-980ef038e67a
+
+		changedProperty = Name
+
+		changedProperty = FormatString
+
+	measure 'Filter Label' =
+			
+			VAR Country =
+			    CONCATENATEX(
+			        VALUES(Dim_Country[Country]),
+			        Dim_Country[Country],
+			        ", "
+			    )
+			
+			VAR Quarter =
+			    CONCATENATEX(
+			        VALUES(DateTable[Year-Quarter]),
+			        DateTable[Year-Quarter],
+			        ", "
+			    )
+			
+			RETURN
+			Country & " Market in " & Quarter
+		lineageTag: 4211dde6-7da6-4175-af94-c594e22f153b
+
+		changedProperty = Name
+
+	measure 'Total Profit' = SUM(Fact_Sales[profit])
+		lineageTag: bbf98d84-263a-495b-9f49-7ee3ccc13bcc
+
+		changedProperty = Name
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Median Sales Vertical Line' = ```
+			
+			VAR MedianVal = 
+			    MEDIANX(
+			        KEEPFILTERS(
+			            SUMMARIZE(
+			                ALLSELECTED('Fact_Sales'), 
+			                Fact_Sales[category], 
+			                Fact_Sales[segment]
+			            )
+			        ), 
+			        [Total Sales]
+			    )
+			RETURN
+			    MedianVal
+			```
+		lineageTag: 52d7745d-778d-4bef-8e27-043fb550307e
+
+		changedProperty = Name
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Cogs' = [Total Sales] - [Total Profit]
+		lineageTag: a66abb10-f09d-4dd0-9114-2ffee1f7e5eb
+
+		changedProperty = Name
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Median Shipping Time' = ```
+			
+			MEDIANX(
+			    Fact_Sales, 
+			    DATEDIFF(Fact_Sales[order_date], Fact_Sales[ship_date], DAY)
+			)
+			```
+		lineageTag: d379f98f-0e66-409f-9609-dab83f7ebaae
+
+		changedProperty = Name
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Min Shipping Time' = ```
+			
+			MINX(
+			    Fact_Sales, 
+			    DATEDIFF(Fact_Sales[order_date], Fact_Sales[ship_date], DAY)
+			)
+			```
+		formatString: 0
+		lineageTag: babc2e0f-59e3-417a-9750-1903b1e2708a
+
+		changedProperty = Name
+
+	measure 'Max Shipping Time' = ```
+			
+			MAXX(
+			    Fact_Sales, 
+			    DATEDIFF(Fact_Sales[order_date], Fact_Sales[ship_date], DAY)
+			)
+			```
+		formatString: 0
+		lineageTag: a3522ad7-8eca-461b-b193-89fc51a83ba6
+
+		changedProperty = Name
+
+	measure 'Order Counts' = COUNT(Fact_Sales[order_id])
+		formatString: 0
+		lineageTag: 10576833-f24f-43a4-b362-e5106a1d2971
+
+		changedProperty = Name
+
+	measure AOV =
+			AVERAGEX(
+			    Fact_Sales,
+			    DIVIDE(
+			        [Total Sales], [Order Counts]
+			    )
+			)
+		lineageTag: 04f87d6c-5b6d-48db-b6b9-1cf016075edc
+
+		changedProperty = Name
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Profit PQ' = ```
+			
+			CALCULATE(
+			    [Total Profit],
+			    REMOVEFILTERS(DateTable[Year-Quarter]),
+			    DATEADD(DateTable[date copy], -1, QUARTER)    
+			)
+			```
+		lineageTag: 436d8e22-c15a-467a-8828-b94ffcc4f1ae
+
+		changedProperty = Name
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column -
+		dataType: int64
+		formatString: 0
+		lineageTag: d33ec087-d823-4c0f-af57-23d741c91097
+		sourceLineageTag: c6ed5545-b1c9-4195-b24f-2f359f165de9
+		dataCategory: Uncategorized
+		summarizeBy: sum
+		sourceColumn: -
+
+		annotation SummarizationSetBy = User
+
+	partition _measures = entity
+		mode: directQuery
+		source
+			entityName: _measures
+			expressionSource: 'DirectQuery to AS - SM_superstore'
+

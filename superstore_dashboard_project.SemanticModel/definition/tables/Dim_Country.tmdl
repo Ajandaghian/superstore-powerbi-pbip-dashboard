@@ -1,0 +1,55 @@
+table Dim_Country
+	lineageTag: caa5305b-1a5a-45d9-8a68-a460c3b8b5c3
+
+	column Country
+		lineageTag: 1f5b517e-668b-495b-a651-f33419766558
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Country]
+
+		annotation SummarizationSetBy = Automatic
+
+	column CountryCode
+		lineageTag: ef66157c-68ed-4c59-b669-194e5cba7388
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [CountryCode]
+
+		annotation SummarizationSetBy = Automatic
+
+	column FlagURL
+		lineageTag: b417783a-4c87-4b73-be9c-c0027c42904b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [FlagURL]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Flag =
+			
+			SWITCH(
+			    Dim_Country[CountryCode],
+			    "CA", UNICHAR(127464) & UNICHAR(127462),
+			    "US", UNICHAR(127482) & UNICHAR(127480)
+			)
+		lineageTag: 0e2a8ad8-6195-4059-a6ab-3c93e3b2f58c
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Country = calculated
+		mode: import
+		source =
+				
+				DATATABLE(
+				    "Country", STRING,
+				    "CountryCode", STRING,
+				    "FlagURL", STRING,
+				{
+				    {"Canada", "CA", "https://flagcdn.com/w40/ca.png" },
+				    {"United States", "US", "https://flagcdn.com/w40/us.png"}
+				}
+				)
+
+	annotation PBI_Id = 4eb46f016c014b55869b6a909e0d40c4
+
